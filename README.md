@@ -13,4 +13,4 @@ deno task test     # Run tests
 
 ## Licence
 
-LGPL 3.0 + MPL 2.0
+LGPL-3.0-only
